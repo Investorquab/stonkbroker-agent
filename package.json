@@ -1,0 +1,21 @@
+{
+  "name": "stonkbroker-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Connects a StonkBroker ERC-6551 token-bound wallet to an autonomous trading agent on Robinhood Chain, trades tokenized stocks, and posts every trade to X.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "once": "node src/index.js --once",
+    "status": "node src/index.js --status"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4",
+    "twitter-api-v2": "^1.18.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
